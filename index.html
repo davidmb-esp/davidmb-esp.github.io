@@ -18,6 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231f4e79'/%3E%3Cpath d='M6 22h8l4-12h8' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css">
+<script>try{if(localStorage.getItem('tema')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 </head>
 <body>
 <header class="barra"><div class="caja">
@@ -25,8 +26,9 @@
 <nav aria-label="Secciones">
 <a class="oculta" href="#proyectos">Proyectos</a>
 <a class="oculta" href="#experiencia">Experiencia</a>
-<a href="#contacto">Contacto</a>
+<a class="oculta" href="#contacto">Contacto</a>
 <a class="idioma" href="en/" lang="en">English</a>
+<button class="tema" id="tema" type="button" aria-pressed="false" data-oscuro="Oscuro" data-claro="Claro"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 0 0 12.4z" fill="currentColor"/></svg><span>Oscuro</span></button>
 </nav></div></header>
 
 <main id="inicio">
@@ -116,5 +118,6 @@
 </div></section>
 </main>
 <footer><div class="caja">David Martínez Barrué, Barcelona.</div></footer>
+<script>(function(){var b=document.getElementById('tema'),r=document.documentElement,s=b.querySelector('span');function pon(o){if(o){r.setAttribute('data-theme','dark')}else{r.removeAttribute('data-theme')}s.textContent=o?b.dataset.claro:b.dataset.oscuro;b.setAttribute('aria-pressed',o?'true':'false')}var o=r.getAttribute('data-theme')==='dark';pon(o);b.addEventListener('click',function(){o=!o;pon(o);try{localStorage.setItem('tema',o?'dark':'light')}catch(e){}})})();</script>
 </body>
 </html>
