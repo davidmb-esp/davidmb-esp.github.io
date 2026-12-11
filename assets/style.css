@@ -11,7 +11,20 @@
   --acero: #5d6976;
   --linea: #d3dae2;
   --marca: #f2b705;
+  --pie: #12263a;
   --ancho: 1080px;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --papel: #142535;
+  --blanco: #0d1924;
+  --tinta: #e6edf3;
+  --azul: #8dbbe6;
+  --acero: #a3b3c4;
+  --linea: #2b3f54;
+  --pie: #08121b;
+  color-scheme: dark;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -26,11 +39,14 @@ a:focus-visible, .boton:focus-visible { outline: 3px solid var(--marca); outline
 /* Cabecera */
 .barra { border-bottom: 1px solid var(--linea); background: var(--blanco); position: sticky; top: 0; z-index: 5; }
 .barra .caja { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.6rem; }
-.barra .nombre { font-weight: 600; color: var(--tinta); text-decoration: none; }
+.barra .nombre { font-weight: 600; color: var(--tinta); text-decoration: none; white-space: nowrap; }
 .barra nav { display: flex; align-items: center; gap: 1.4rem; font-size: 1rem; }
 .barra nav a { color: var(--tinta); text-decoration: none; }
 .barra nav a:hover { text-decoration: underline; }
-.barra nav .idioma { border: 1px solid var(--linea); padding: 0.15rem 0.6rem; border-radius: 3px; color: var(--acero); }
+.barra nav .idioma, .barra nav .tema { border: 1px solid var(--linea); padding: 0.15rem 0.6rem; border-radius: 3px; color: var(--acero); }
+.barra nav .tema { font: inherit; background: transparent; cursor: pointer; display: inline-flex; align-items: center; gap: 0.4rem; }
+.barra nav .tema:hover { color: var(--tinta); border-color: var(--acero); }
+.barra nav .tema svg { width: 1em; height: 1em; }
 
 /* Portada */
 .portada { background: var(--papel); border-bottom: 1px solid var(--linea); }
@@ -74,6 +90,12 @@ h1 { font-family: 'Barlow Condensed', 'Barlow', sans-serif; font-weight: 600; fo
 .esquema svg { width: 100%; height: auto; }
 .esquema text { font-family: 'Barlow', sans-serif; font-size: 13px; fill: var(--tinta); }
 .esquema .fino { font-size: 12px; fill: var(--acero); }
+.esquema [stroke="#1f4e79"] { stroke: var(--azul); }
+.esquema [stroke="#12263a"] { stroke: var(--tinta); }
+.esquema [fill="#12263a"] { fill: var(--tinta); }
+.esquema [stroke="#5d6976"] { stroke: var(--acero); }
+.esquema [fill="#d3dae2"] { fill: var(--linea); }
+.esquema [fill="#ffffff"] { fill: var(--papel); }
 .proyecto h3 { font-size: 1.55rem; line-height: 1.2; font-weight: 600; }
 .proyecto .meta { color: var(--acero); font-size: 1rem; margin: 0.3rem 0 1rem; }
 .proyecto p { max-width: 62ch; }
@@ -95,17 +117,17 @@ h1 { font-family: 'Barlow Condensed', 'Barlow', sans-serif; font-weight: 600; fo
 .ficha dd small { display: block; color: var(--acero); font-size: 0.95rem; }
 
 /* Contacto */
-.contacto { background: var(--tinta); color: var(--blanco); border-top: 0 !important; }
-.contacto h2 { color: var(--blanco); }
+.contacto { background: var(--pie); color: #ffffff; border-top: 0 !important; }
+.contacto h2 { color: #ffffff; }
 .contacto p { max-width: 56ch; color: #d6dee7; }
 .contacto .vias { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.6rem; }
-.contacto .boton { border-color: var(--blanco); color: var(--blanco); }
-.contacto .boton.lleno { background: var(--marca); border-color: var(--marca); color: var(--tinta); }
-.contacto .boton.lleno:hover { background: var(--blanco); border-color: var(--blanco); }
+.contacto .boton { border-color: #ffffff; color: #ffffff; }
+.contacto .boton.lleno { background: var(--marca); border-color: var(--marca); color: #12263a; }
+.contacto .boton.lleno:hover { background: #ffffff; border-color: #ffffff; }
 .contacto .boton.hueco:hover { background: rgba(255,255,255,0.12); }
 .contacto .correo { margin-top: 1.4rem; font-size: 1rem; }
-.contacto .correo a { color: var(--blanco); }
-footer { background: var(--tinta); color: #9fb0c2; font-size: 0.9rem; padding: 0 0 2rem; }
+.contacto .correo a { color: #ffffff; }
+footer { background: var(--pie); color: #9fb0c2; font-size: 0.9rem; padding: 0 0 2rem; }
 footer .caja { border-top: 1px solid #2c4258; padding-top: 1.2rem; }
 
 @media (max-width: 860px) {
@@ -113,7 +135,8 @@ footer .caja { border-top: 1px solid #2c4258; padding-top: 1.2rem; }
   .portada .caja { grid-template-columns: 1fr; gap: 2.4rem; padding-top: 2.8rem; padding-bottom: 2.8rem; }
   .proyecto, .dos { grid-template-columns: 1fr; gap: 1.6rem; }
   .seccion { padding: 3rem 0; }
-  .barra nav { gap: 0.9rem; font-size: 0.95rem; }
+  .barra nav { gap: 0.6rem; font-size: 0.95rem; }
+  .barra .nombre { font-size: 1rem; }
   .barra nav .oculta { display: none; }
   .ficha div { grid-template-columns: 1fr; gap: 0.1rem; }
 }
