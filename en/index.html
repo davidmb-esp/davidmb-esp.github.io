@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David Martínez Barrué · Engineering portfolio</title>
+<meta name="description" content="Industrial Technologies student (UPC–UPF) in Barcelona. Design, calculation and testing projects with SolidWorks and ANSYS. Looking for an internship from February 2027.">
+<link rel="canonical" href="https://davidmb-esp.github.io/en/">
+<link rel="alternate" hreflang="es" href="https://davidmb-esp.github.io/">
+<link rel="alternate" hreflang="en" href="https://davidmb-esp.github.io/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="David Martínez Barrué · Engineering portfolio">
+<meta property="og:description" content="Industrial Technologies student (UPC–UPF) in Barcelona. Design, calculation and testing projects with SolidWorks and ANSYS. Looking for an internship from February 2027.">
+<meta property="og:url" content="https://davidmb-esp.github.io/en/">
+<meta property="og:image" content="https://davidmb-esp.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231f4e79'/%3E%3Cpath d='M6 22h8l4-12h8' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="barra"><div class="caja">
+<a class="nombre" href="#inicio">David Martínez Barrué</a>
+<nav aria-label="Sections">
+<a class="oculta" href="#proyectos">Projects</a>
+<a class="oculta" href="#experiencia">Experience</a>
+<a href="#contacto">Contact</a>
+<a class="idioma" href="../" lang="es">Español</a>
+</nav></div></header>
+
+<main id="inicio">
+<section class="portada"><div class="caja">
+<div>
+<h1>I design parts, run the numbers and test them until they break.</h1>
+<div class="quien"><img src="../assets/david.jpg" alt="David Martínez Barrué" width="480" height="600"><p>I am David Martínez Barrué, a student of Industrial Technologies and Economic Analysis (UPC–UPF) in Barcelona. I am looking for an internship from February 2027 in operations, industrial processes or energy.</p></div>
+<div class="acciones"><a class="boton lleno" href="../cv/CV_David_Martinez_Barrue_EN.pdf">Download CV (PDF)</a><a class="boton hueco" href="#proyectos">See the projects</a></div>
+</div>
+<aside class="ensayos" aria-label="What I calculated and what happened">
+<h2>What I calculated and what happened</h2><p class="nota">Figures from two degree projects.</p>
+<div class="fila"><div class="que">Force to close the tweezers</div>
+<div class="par"><span>Predicted</span><div class="pista"><span style="--w:97.4%"></span></div><span class="valor">38 N</span></div>
+<div class="par real"><span>Tested</span><div class="pista"><span style="--w:100%"></span></div><span class="valor">39 N</span></div></div><div class="fila"><div class="que">Force to break the tweezers</div>
+<div class="par"><span>Predicted</span><div class="pista"><span style="--w:100%"></span></div><span class="valor">255 N</span></div>
+<div class="par real"><span>Tested</span><div class="pista"><span style="--w:91.4%"></span></div><span class="valor">233 N</span></div></div><div class="fila"><div class="que">Beam deflection under 300 N</div>
+<div class="par"><span>By hand</span><div class="pista"><span style="--w:100%"></span></div><span class="valor">1.13 mm</span></div>
+<div class="par real"><span>ANSYS</span><div class="pista"><span style="--w:99.2%"></span></div><span class="valor">1.12 mm</span></div></div>
+</aside>
+</div></section>
+
+<section class="seccion" id="proyectos"><div class="caja">
+<h2>Projects</h2>
+<article class="proyecto">
+<figure class="esquema"><svg viewBox="0 0 380 210" role="img" aria-label="Diagram of the beam with its two supports and the load">
+<g fill="none" stroke="#1f4e79" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M40 140 H150 L188 62 H330"/></g>
+<g fill="#d3dae2" stroke="#5d6976" stroke-width="1"><rect x="56" y="84" width="62" height="42"/><rect x="258" y="82" width="62" height="42"/></g>
+<g fill="#12263a"><path d="M40 146 l-11 18 h22z"/><path d="M240 68 l-11 18 h22z"/></g>
+<g stroke="#12263a" stroke-width="2" fill="#12263a"><line x1="330" y1="14" x2="330" y2="48"/><path d="M330 56 l-6 -11 h12z" stroke="none"/></g>
+<g stroke="#5d6976" stroke-width="1"><line x1="40" y1="186" x2="240" y2="186"/><line x1="40" y1="180" x2="40" y2="192"/><line x1="240" y1="180" x2="240" y2="192"/></g>
+<text x="24" y="136">A</text><text x="236" y="104">B</text><text x="342" y="66">C</text>
+<text x="290" y="28" text-anchor="end">300 N</text>
+<text x="140" y="203" text-anchor="middle" class="fino">500 mm</text>
+<text x="87" y="109" text-anchor="middle" class="fino" style="font-size:11px">obstacle</text><text x="289" y="107" text-anchor="middle" class="fino" style="font-size:11px">obstacle</text>
+</svg><figcaption>Diagram of the problem, not to scale.</figcaption></figure>
+<div><h3>Steel beam: design, construction and testing</h3><p class="meta">Strength of Materials, 2025. Team of three.</p><p>The beam had to clear two obstacles on two supports, carry 300 N at its end and deflect less than 15 mm. We chose steel over aluminium and wood, measured its yield strength with a tensile test (250 N/mm²) and sized an inverted T-section of 10 × 29 × 1.5 mm with a safety factor of 2. A workshop welded it from our drawings.</p><p class="hice"><b>My part:</b> SolidWorks model, ANSYS simulation, hand calculations and dealing with the workshop.</p><dl class="datos"><div><dt>Deflection at the end</dt><dd>1.13 mm by hand and 1.12 mm in ANSYS</dd></div><div><dt>Maximum stress</dt><dd>137.0 N/mm² by hand and 136.3 in ANSYS</dd></div><div><dt>Mass</dt><dd>302 g</dd></div><div><dt>Manufacturing cost</dt><dd>€40</dd></div></dl></div>
+</article><article class="proyecto">
+<figure class="esquema"><svg viewBox="34 0 380 210" role="img" aria-label="Diagram of the tweezers holding a cylinder">
+<path d="M78 76 L262 58 Q330 105 262 152 L78 134" fill="none" stroke="#1f4e79" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="74" cy="105" r="25" fill="#d3dae2" stroke="#5d6976" stroke-width="1"/>
+<g stroke="#12263a" stroke-width="2" fill="#12263a"><line x1="170" y1="14" x2="170" y2="46"/><path d="M170 55 l-6 -11 h12z" stroke="none"/><line x1="170" y1="196" x2="170" y2="164"/><path d="M170 155 l-6 11 h12z" stroke="none"/></g>
+<text x="182" y="26">F</text><text x="182" y="194">F</text>
+<text x="74" y="110" text-anchor="middle" class="fino">150 g</text>
+<text x="74" y="62" text-anchor="middle" class="fino">Ø 52 mm</text>
+<text x="318" y="54" class="fino">PMMA</text>
+<g stroke="#f2b705" stroke-width="3" fill="none"><circle cx="296" cy="105" r="13"/></g>
+<text x="318" y="110" class="fino">critical point</text>
+</svg><figcaption>Diagram of the tweezers with the test cylinder, not to scale.</figcaption></figure>
+<div><h3>Elastic acrylic tweezers</h3><p class="meta">Continuum Mechanics, 2024. Team project.</p><p>One-piece tweezers that had to hold a 150 g steel cylinder, close without breaking and survive the hardest squeeze of a hand. We went through three designs: the first used too much material and the second concentrated stress at a sharp corner, which we rounded in the third. It was laser-cut from a 10 mm PMMA sheet and tested to failure. It broke at the point the simulation had flagged.</p><p class="hice"><b>My part:</b> SolidWorks model, ANSYS APDL simulation, calculations and dealing with the workshop.</p><dl class="datos"><div><dt>Closing force</dt><dd>38 N predicted and 39 N measured</dd></div><div><dt>Breaking force</dt><dd>255 N predicted and 233 N measured</dd></div><div><dt>Mechanical effectiveness</dt><dd>42.8% predicted and 45.3% measured</dd></div><div><dt>Manufacturing cost</dt><dd>€24.95</dd></div></dl></div>
+</article><article class="proyecto">
+<figure class="esquema"><svg viewBox="0 0 380 210" role="img" aria-label="Diagram of the collector on its rotating support">
+<g fill="none" stroke="#5d6976" stroke-width="1" stroke-dasharray="4 4"><path d="M102 100 A88 88 0 0 1 278 100"/></g>
+<g fill="none" stroke="#12263a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M130 190 L190 104 L250 190"/><line x1="104" y1="190" x2="276" y2="190"/><line x1="156" y1="152" x2="224" y2="152"/></g>
+<path d="M118 52 Q190 150 262 52" fill="none" stroke="#1f4e79" stroke-width="6" stroke-linecap="round"/>
+<circle cx="190" cy="64" r="6" fill="#f2b705" stroke="#12263a" stroke-width="1.5"/>
+<circle cx="190" cy="104" r="8" fill="#ffffff" stroke="#12263a" stroke-width="3"/>
+<g stroke="#1f4e79" stroke-linecap="round"><line x1="214" y1="150" x2="226" y2="118" stroke-width="7"/><line x1="226" y1="118" x2="236" y2="92" stroke-width="3"/></g>
+<text x="92" y="104" class="fino" text-anchor="end">105°</text><text x="288" y="104" class="fino">105°</text>
+<text x="190" y="40" class="fino" text-anchor="middle">absorber tube</text>
+<text x="246" y="132" class="fino">hydraulic cylinder</text>
+</svg><figcaption>Front view of the support, not to scale.</figcaption></figure>
+<div><h3>Support for a parabolic trough solar collector</h3><p class="meta">Industrial Design, 2023. Team of five.</p><p>A structure for a collector in a solar thermal plant that has to follow the sun through the day. The assembly, modelled in SolidWorks, has a fixed support, a moving support, a ball bearing and a hydraulic cylinder that turns the collector 105° to each side. We worked out how far the cylinder must advance each minute for a given number of sun hours and delivered the technical drawings.</p><dl class="datos"><div><dt>Collector rotation</dt><dd>105° to each side</dd></div><div><dt>Cylinder stroke</dt><dd>198 cm</dd></div><div><dt>Cylinder feed</dt><dd>0.46 to 0.68 cm/min</dd></div><div><dt>Materials</dt><dd>forged stainless steel and aluminium 1060</dd></div></dl></div>
+</article>
+</div></section>
+
+<section class="seccion" id="experiencia"><div class="caja">
+<h2>Experience</h2>
+<div class="dos">
+<div class="bloque"><h3>Airport operations</h3><p class="meta">Iberia and South Europe Ground Services. Seasons of 2023, 2025 and 2026.</p><p>Three seasons as a passenger services agent (ground handling) alongside my degree. Check-in and boarding of flights, about one per hour, and passenger incidents at the desk and the boarding gate.</p></div><div class="bloque"><h3>Tutoring and school support</h3><p class="meta">Self-employed since 2022. Aral Psychopedagogical Centre in 2023.</p><p>I give private lessons in maths, physics, technology and English. At the Aral centre I gave one-to-one support to students with learning difficulties.</p></div>
+</div></div></section>
+
+<section class="seccion" id="ficha"><div class="caja">
+<h2>Education and tools</h2>
+<dl class="ficha"><div><dt>Degree</dt><dd>Industrial Technologies and Economic Analysis, ETSEIB (UPC) and UPF<small>2021 to 2028 (expected). Joint degree taught in English.</small></dd></div><div><dt>Design and simulation</dt><dd>SolidWorks, ANSYS and AutoCAD</dd></div><div><dt>Programming</dt><dd>MATLAB, Simulink, Python and R</dd></div><div><dt>Languages</dt><dd>Native Catalan and Spanish, advanced English (C1) and basic German (A2)</dd></div><div><dt>Availability</dt><dd>From February 2027, 4 to 6 hours a day<small>Extracurricular internship under a UPC agreement. Driving licence and own car.</small></dd></div></dl>
+</div></section>
+
+<section class="seccion contacto" id="contacto"><div class="caja">
+<h2>Do you have an internship opening?</h2>
+<p>Write to me by email or on LinkedIn. I can start in February 2027 in and around Barcelona.</p>
+<div class="vias">
+<a class="boton lleno" href="mailto:davidmb090503@gmail.com">Send an email</a>
+<a class="boton hueco" href="https://www.linkedin.com/in/david-martinez-barrue">LinkedIn</a>
+<a class="boton hueco" href="../cv/CV_David_Martinez_Barrue_ES.pdf">CV in Spanish</a>
+<a class="boton hueco" href="../cv/CV_David_Martinez_Barrue_EN.pdf">CV in English</a>
+</div>
+<p class="correo"><a href="mailto:davidmb090503@gmail.com">davidmb090503@gmail.com</a></p>
+</div></section>
+</main>
+<footer><div class="caja">David Martínez Barrué, Barcelona.</div></footer>
+</body>
+</html>
